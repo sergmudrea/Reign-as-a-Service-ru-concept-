@@ -95,5 +95,9 @@
 «Мы не ждём, пока кто-то сверху починит систему. Мы собираем 100 инженеров и 10 000 соотечественников по всему миру, чтобы за 6 месяцев построить первый полностью автономный, прозрачный до копейки узел жизни для одной школы. Чертежи — открытые. Бюджет — в прямом эфире. Чиновников в цепочке — ноль. Докажем на одном объекте, что мы умеем строить лучше, дешевле и честнее — и масштабируем на всю страну».
 
 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/82a37fde-466c-48cd-b3df-aaf95b98a046" />
 <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/2d97ea8b-fd0e-4d3f-935c-1c7ff8512d38" />
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/f299d5e3-9d7a-4ce9-a671-1ba025fa8bba" />
+
+
 
